@@ -1,0 +1,171 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #d8b4ff, #6a1b9a);
+  color: #3c096c;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #ffffff;
+  margin: 20px 0;
+  font-size: 2.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+form {
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px 30px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  margin: 20px auto;
+  width: 90%;
+}
+
+form .form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+form .form-group label {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #5a189a;
+  margin-bottom: 5px;
+}
+
+form .form-group input,
+form .form-group select {
+  padding: 12px;
+  border: 2px solid #c77dff;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #3c096c;
+  background: #f8f0ff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form .form-group input:focus,
+form .form-group select:focus {
+  border-color: #5a189a;
+  box-shadow: 0 0 8px rgba(90, 24, 154, 0.4);
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #7209b7;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #560bad;
+}
+
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+table th,
+table td {
+  padding: 15px;
+  text-align: center;
+  font-size: 1rem;
+  color: #3c096c;
+}
+
+table th {
+  background: #7209b7;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+table tr:nth-child(even) {
+  background: #f8f0ff;
+}
+
+table tr:hover {
+  background: #eaddff;
+  cursor: pointer;
+}
+
+table button {
+  padding: 8px 15px;
+  background: #5a189a;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+table button:hover {
+  background: #3c096c;
+}
+
+.stats {
+  max-width: 600px;
+  margin: 20px auto;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+}
+
+.stats span {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #3c096c;
+  font-weight: bold;
+}
+
+.sort-buttons {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.sort-buttons button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  background: #5a189a;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sort-buttons button:hover {
+  background: #3c096c;
+}

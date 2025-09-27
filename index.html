@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
+    <title>إدارة المنتجات</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>إدارة المنتجات</h1>
+
+    <form id="productForm">
+      <div class="form-group">
+        <label for="productName">اسم المنتج</label>
+        <input
+          type="text"
+          id="productName"
+          placeholder="أدخل اسم المنتج"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label for="productDescription">وصف المنتج</label>
+        <input
+          type="text"
+          id="productDescription"
+          placeholder="أدخل وصف المنتج"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label for="productPrice">السعر</label>
+        <input
+          type="number"
+          id="productPrice"
+          placeholder="أدخل السعر"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label for="productCategory">الفئة</label>
+        <select id="productCategory" required>
+          <option value="">اختر الفئة</option>
+          <option value="إلكترونيات">إلكترونيات</option>
+          <option value="أثاث">أثاث</option>
+          <option value="ملابس">ملابس</option>
+        </select>
+      </div>
+      <button type="submit">إضافة المنتج</button>
+    </form>
+
+    <div class="sort-buttons">
+      <button onclick="sortProducts('asc')">ترتيب تصاعدي</button>
+      <button onclick="sortProducts('desc')">ترتيب تنازلي</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>اسم المنتج</th>
+          <th>الوصف</th>
+          <th>السعر</th>
+          <th>الفئة</th>
+          <th>الإجراءات</th>
+        </tr>
+      </thead>
+      <tbody id="productTable"></tbody>
+    </table>
+
+    <div class="stats">
+      <span id="totalProducts">إجمالي المنتجات: 0</span>
+      <span id="averagePrice">متوسط السعر: 0</span>
+      <span id="cheapestProduct">أرخص منتج: N/A</span>
+      <span id="mostExpensiveProduct">أغلى منتج: N/A</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
